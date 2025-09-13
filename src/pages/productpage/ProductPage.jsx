@@ -7,7 +7,7 @@ import Truck from "./truck.png";
 import Price from "./price-tag.png";
 import data from "../../products";
 import { useEffect } from "react";
-import Posts from "./Posts.js";
+import Posts from "./Posts.jsx";
 import Ratings from "./rating.png";
 import { Link } from "react-router-dom";
 import {
