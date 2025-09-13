@@ -1,0 +1,125 @@
+/*.slide img {
+  width: 100vw;
+  height: 50%;
+}
+.slide {
+  margin-top: 9vh;
+}
+.slide .slick-prev:before,
+.slide .slick-next:before {
+  border: none;
+  color: transparent;
+  font-size: 20px;
+}*/
+
+/*.slide img {
+  width: auto; /* العرض على قد الصورة */
+  height: auto; /* الارتفاع الطبيعي */
+  max-width: 100%; /* متعديش عرض الشاشة */
+  max-height: 500px; /* تحدد أقصى ارتفاع مناسب */
+  object-fit: contain; /* يخلي الصورة تبان كاملة */
+  display: block;
+  margin: 0 auto; /* يوسّط الصورة */
+}
+
+.slide {
+  margin-top: 9vh;
+  text-align: center; /* يوسّط المحتوى */
+}
+
+.slide .slick-prev:before,
+.slide .slick-next:before {
+  border: none;
+  color: black; /* رجّع اللون للسهم */
+  font-size: 20px;
+}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*.slide {
+  margin-top: 9vh;
+  text-align: center;
+  background: #f9f9f9;      /* خلفية فاتحة للسلايدر */
+  padding: 20px 0;
+}
+
+.slide img {
+  height: 350px;            /* كل الصور نفس الطول */
+  width: auto;              /* العرض تلقائي */
+  object-fit: contain;      /* الصورة كاملة من غير قص */
+  margin: 0 auto;           /* توسيط */
+  border-radius: 10px;      /* زوايا ناعمة */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* ظل خفيف */
+  transition: transform 0.3s ease-in-out;
+}
+
+.slide img:hover {
+  transform: scale(1.05);   /* تكبير بسيط عند المرور */
+}
+
+.slide .slick-prev:before,
+.slide .slick-next:before {
+  color: #333;              /* لون أسهم واضح */
+  font-size: 28px;
+}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.slide {
+  margin-top: 9vh;
+  text-align: center;
+  background: #f9f9f9;
+  padding: 20px 0;
+}
+
+.slide img {
+  height: 400px;       /* نفس الطول للصور */
+  width: auto;
+  object-fit: contain; /* يخلي الصورة كاملة من غير ما تتقطع */
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease-in-out;
+}
+
+.slide img:hover {
+  transform: scale(1.03);
+}
+
+.slick-dots li button:before {
+  font-size: 12px;
+  color: #333;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #007bff;
+}
+
+
